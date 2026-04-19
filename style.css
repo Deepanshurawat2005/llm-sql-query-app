@@ -1,0 +1,62 @@
+/* Deep Dark Background */
+.stApp {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+/* Container Spacing */
+.main-container {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* Custom Header Styling */
+.header-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+}
+
+.header-subtitle {
+    color: #94a3b8;
+    margin-bottom: 3rem;
+}
+
+/* Modern Input Box */
+div[data-baseweb="input"] {
+    background-color: #1e293b !important;
+    border-radius: 12px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* The Bold Green Result Card */
+.result-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 3rem;
+    border-radius: 20px;
+    margin-top: 2rem;
+    border-left: 6px solid #10b981;
+    animation: slideIn 0.5s ease-out;
+}
+
+.label {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+.answer-text {
+    font-size: 6rem;
+    font-weight: 900;
+    color: #10b981; /* Bold Green */
+    margin: 10px 0;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
